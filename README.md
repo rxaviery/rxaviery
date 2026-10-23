@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Renz Pastrana
+# Hi, I'm Renz Pastrana
 
 ### Aspiring Full-Stack & Mobile Developer from Davao City, Philippines
 
