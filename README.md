@@ -20,7 +20,7 @@ Building modern web and mobile applications while exploring AI, cloud technologi
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🔧 FixFinder
 A **TBI-backed** home services marketplace connecting homeowners with skilled workers in Davao City. Built with **React Native, Expo, Supabase, Firebase, and TypeScript**.
