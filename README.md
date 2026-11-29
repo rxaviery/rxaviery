@@ -73,7 +73,7 @@ A full-stack management system developed for the **University of the Immaculate 
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
 
-**Also experienced with:** Expo • TensorFlow Lite • scikit-learn • Librosa
+**Also experienced with:** Expo • scikit-learn • Librosa
 
 ---
 
