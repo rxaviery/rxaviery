@@ -26,7 +26,7 @@ Building modern web and mobile applications while exploring AI, cloud technologi
 A **TBI-backed** home services marketplace connecting homeowners with skilled workers in Davao City. Built with **React Native, Expo, Supabase, Firebase, and TypeScript**.
 
 ### 🎵 FitNESS
-An AI-powered mobile application that classifies exercise intensity using voice recordings with **Flutter, FastAPI, Python, and TensorFlow Lite**.
+A Machine Learning mobile application that classifies exercise intensity using voice recordings with **Flutter, FastAPI, Python, and TensorFlow Lite**.
 
 ### 🎼 Book-It-Now
 A full-stack management system developed for the **University of the Immaculate Conception – College of Music**, featuring RFID-based attendance and access logging, room reservations, digital logbooks, instrument inventory, student records, and administrative reporting.
