@@ -23,10 +23,16 @@ Building modern web and mobile applications while exploring AI, cloud technologi
 ## Featured Projects
 
 ### 🔧 FixFinder
-A **TBI-backed** home services marketplace connecting homeowners with skilled workers in Davao City. Built with **React Native, Expo, Supabase, Firebase, and TypeScript**.
+A **TBI-backed**, AI-assisted home services marketplace for Davao City. Homeowners post a job, get an instant **AI cost estimate** from photos, then hire verified electricians, plumbers, and carpenters. Workers apply with a quote, and both sides rate each other.
 
-### 🎵 FitNESS
-A Machine Learning mobile application that classifies exercise intensity using voice recordings with **Flutter, FastAPI, Python, and TensorFlow Lite**.
+- **Mobile app:** React Native, Expo, and TypeScript
+- **Admin dashboard:** Next.js for staff verification, reports, and billing
+- **Backend:** Supabase (Postgres + PostGIS, Auth, Realtime, Edge Functions) and Firebase
+- **AI:** Gemini analyzes job photos and descriptions to estimate a price range with a confidence score
+- **Highlights:** race-safe hiring with Postgres advisory locks, server-side price ceilings, location privacy down to the barangay level, and an append-only billing ledger
+
+### 🎙️ FitNESS
+A **RPIC-backed** mobile app that classifies a student's exercise intensity (Light, Moderate, or Vigorous) from their voice, based on the Talk Test. Students read a short sentence before and after exercise, and the app compares the two recordings, looking at how pitch, voice quality, reading time, and breathing pauses change. A **Random Forest model** trained on real recordings from 83 students in PATHFIT PE classes does the classification, with ethics clearance from the university research ethics committee. Built with **Flutter, Dart Frog, MySQL, Python (FastAPI, scikit-learn, librosa), and Docker**, deployed on a VPS behind Cloudflare Tunnel.
 
 ### 🎼 Book-It-Now
 A full-stack management system developed for the **University of the Immaculate Conception – College of Music**, featuring RFID-based attendance and access logging, room reservations, digital logbooks, instrument inventory, student records, and administrative reporting.
