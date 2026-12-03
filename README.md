@@ -35,7 +35,7 @@ A **TBI-backed**, AI-assisted home services marketplace for Davao City. Homeowne
 A **RPIC-backed** mobile app that classifies a student's exercise intensity (Light, Moderate, or Vigorous) from their voice, based on the Talk Test. Students read a short sentence before and after exercise, and the app compares the two recordings, looking at how pitch, voice quality, reading time, and breathing pauses change. A **Random Forest model** trained on real recordings from 83 students in PATHFIT PE classes does the classification, with ethics clearance from the university research ethics committee. Built with **Flutter, Dart Frog, MySQL, Python (FastAPI, scikit-learn, librosa), and Docker**, deployed on a VPS behind Cloudflare Tunnel.
 
 ### 🎼 Book-It-Now
-A full-stack management system developed for the **University of the Immaculate Conception – College of Music**, featuring RFID-based attendance and access logging, room reservations, digital logbooks, instrument inventory, student records, and administrative reporting.
+A UIC College of Music-backed full-stack management system designed to streamline academic resource management and facility operations. Features RFID-based attendance and access logging, room reservations, digital logbooks, instrument inventory management, student records, and administrative reporting. Implements role-based access for administrators, music deans, and student assistants, with RFID-integrated self-service booking to simplify resource utilization and monitoring. Built with Laravel, PHP, React, TypeScript, MySQL, and Tailwind CSS.
 
 ---
 
